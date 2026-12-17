@@ -15,6 +15,9 @@ Trabalho da disciplina Front-end Engineering, MBA em Engenharia de Software da F
 ## Integrantes
 
 - Christopher Silva, RM 372721
+- Dankann Weissmuller, RM 373187
+- Guilherme Bigois, RM 375698
+- Kayla Viana, RM 374422
 
 ## O que o site faz
 
