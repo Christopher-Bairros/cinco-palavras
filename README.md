@@ -4,9 +4,9 @@ Site para ampliar o vocabulário de inglês. A cada rodada, mostra cinco palavra
 
 Trabalho da disciplina Front-end Engineering, MBA em Engenharia de Software da FIAP (turma 11AOJR).
 
-- **Site publicado:** _adicione a URL do site_
-- **API própria:** _adicione a URL da API_
-- **Repositório da API:** _adicione a URL do repositório_
+- **Site publicado:** https://cinco-palavras.vercel.app
+- **API própria:** https://cinco-palavras-api.vercel.app/ask
+- **Repositório da API:** https://github.com/Christopher-Bairros/cinco-palavras-api
 
 ![Tela do site no desktop, com uma palavra aberta](docs/desktop.png)
 
