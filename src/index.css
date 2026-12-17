@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Jost Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('@fontsource-variable/jost/files/jost-latin-wght-normal.woff2') format('woff2-variations');
+}
+
+@theme {
+  --font-sans: 'Jost Variable', 'Century Gothic', 'Avenir Next', sans-serif;
+  --color-ink: #131a33;
+  --color-azul: #1b45c4;
+  --color-amarelo: #ffc83d;
+  --color-verde: #0b6b45;
+  --color-rosa: #f9b4c8;
+  --color-vermelho: #c22f1f;
+}
+
+@layer base {
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+}
+
+/* Cada palavra entra um degrau à direita da anterior, formando uma escada. */
+@utility escada {
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-left: calc(2.5rem + var(--degrau) * 5vw);
+    padding-right: 2.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0s !important;
+    animation: none !important;
+  }
+}
