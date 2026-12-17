@@ -88,7 +88,7 @@ src/
 
 ## Web Vitals
 
-Medição com o Lighthouse em modo celular, na versão de produção executada localmente (`npm run build` e `npm run preview`) com a API local.
+Medição com o Lighthouse 13.6 no site publicado (https://cinco-palavras.vercel.app), em modo celular (Moto G Power emulado, 4G lenta), em 17/12/2026. O relatório completo está em [docs/lighthouse.pdf](docs/lighthouse.pdf).
 
 ![Relatório do Lighthouse](docs/lighthouse.png)
 
@@ -103,7 +103,7 @@ Medição com o Lighthouse em modo celular, na versão de produção executada l
 | --- | --- |
 | FCP | 0,8 s |
 | LCP | 0,8 s |
-| TBT | 10 ms |
+| TBT | 0 ms |
 | CLS | 0,001 |
 | Speed Index | 0,8 s |
 
